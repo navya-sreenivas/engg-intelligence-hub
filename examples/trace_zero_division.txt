@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\you\projects\sample_repo\buggy.py", line 14, in <module>
+    print(report([]))
+  File "C:\Users\you\projects\sample_repo\buggy.py", line 9, in report
+    avg = average(data)
+  File "C:\Users\you\projects\sample_repo\buggy.py", line 5, in average
+    return sum(values) / len(values)
+ZeroDivisionError: division by zero

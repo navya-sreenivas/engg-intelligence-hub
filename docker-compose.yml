@@ -1,0 +1,12 @@
+services:
+  hub:
+    build: .
+    ports: ["8000:8000"]
+    env_file: .env
+    environment:
+      HUB_ALLOWED_ROOT: /workspace
+    volumes:
+      - hub-data:/app/data
+      - ./sample_repo:/workspace/sample_repo:ro   # mount repos you want to scan under /workspace
+volumes:
+  hub-data:

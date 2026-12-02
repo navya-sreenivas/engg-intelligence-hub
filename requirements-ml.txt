@@ -1,0 +1,2 @@
+# Optional: real neural embeddings (large download, ~1 GB with PyTorch)
+sentence-transformers>=3.0
